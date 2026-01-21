@@ -1,0 +1,22 @@
+POST http://localhost:5000/api/auth/register
+Content-Type: application/json
+{
+  "name": "Godwinonogwuameh",
+  "email": "godwinoameh@email.com",
+  "password": "password775"
+}
+
+POST http://localhost:5000/api/auth/login
+Content-Type: application/json
+{
+ "email": "godwinoameh@email.com",
+  "password": "password775"
+}
+
+POST http://localhost:5000/api/posts
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5NzEzYTMxMmRiYThjZDNjNDFlM2VkMSIsImlhdCI6MTc2OTAyODE3NiwiZXhwIjoxNzY5MTE0NTc2fQ.xy49RnvprY5GpOzgnPadIuASQ-s-sAdLbqktineq5iA
+Content-Type: application/json
+{
+  "title": "My second Blog Post",
+  "content": "This is the content of my second Blog Post."
+}
